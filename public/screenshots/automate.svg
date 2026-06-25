@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="AUTOMATE — intake agent in production">
+  <defs>
+    <linearGradient id="bg-a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E1520"/>
+      <stop offset="100%" stop-color="#0C1117"/>
+    </linearGradient>
+    <linearGradient id="bar-a" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#56A9FF"/>
+      <stop offset="100%" stop-color="#2EE6C5"/>
+    </linearGradient>
+    <pattern id="grid-a" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#5E7280" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bg-a)"/>
+  <rect width="1280" height="800" fill="url(#grid-a)"/>
+  <!-- sidebar -->
+  <rect x="0" y="0" width="240" height="800" fill="#0C1117" opacity="0.6"/>
+  <rect x="28" y="56" width="120" height="14" rx="3" fill="#2EE6C5" opacity="0.8"/>
+  <rect x="28" y="120" width="160" height="10" rx="2" fill="#5F7280"/>
+  <rect x="28" y="148" width="130" height="10" rx="2" fill="#5F7280"/>
+  <rect x="28" y="176" width="150" height="10" rx="2" fill="#5F7280"/>
+  <rect x="28" y="204" width="110" height="10" rx="2" fill="#56A9FF" opacity="0.7"/>
+  <!-- top bar -->
+  <rect x="240" y="0" width="1040" height="64" fill="#0C1117" opacity="0.5"/>
+  <rect x="276" y="24" width="260" height="16" rx="4" fill="#243240"/>
+  <circle cx="1212" cy="32" r="10" fill="#2EE6C5" opacity="0.7"/>
+  <!-- KPI cards -->
+  <rect x="276" y="100" width="300" height="120" rx="10" fill="#141C25" stroke="#243240"/>
+  <rect x="300" y="124" width="90" height="10" rx="2" fill="#5F7280"/>
+  <text x="300" y="180" font-family="'Space Grotesk', sans-serif" font-size="38" font-weight="700" fill="#EAF1F7">1,284</text>
+  <text x="300" y="204" font-family="'JetBrains Mono', monospace" font-size="13" fill="#2EE6C5">files triaged · this week</text>
+  <rect x="600" y="100" width="300" height="120" rx="10" fill="#141C25" stroke="#243240"/>
+  <rect x="624" y="124" width="70" height="10" rx="2" fill="#5F7280"/>
+  <text x="624" y="180" font-family="'Space Grotesk', sans-serif" font-size="38" font-weight="700" fill="#EAF1F7">38h</text>
+  <text x="624" y="204" font-family="'JetBrains Mono', monospace" font-size="13" fill="#2EE6C5">saved · this week</text>
+  <rect x="924" y="100" width="300" height="120" rx="10" fill="#141C25" stroke="#243240"/>
+  <rect x="948" y="124" width="80" height="10" rx="2" fill="#5F7280"/>
+  <text x="948" y="180" font-family="'Space Grotesk', sans-serif" font-size="38" font-weight="700" fill="#EAF1F7">99.4%</text>
+  <text x="948" y="204" font-family="'JetBrains Mono', monospace" font-size="13" fill="#2EE6C5">accuracy</text>
+  <!-- chart -->
+  <rect x="276" y="260" width="644" height="300" rx="10" fill="#141C25" stroke="#243240"/>
+  <rect x="300" y="284" width="120" height="10" rx="2" fill="#5F7280"/>
+  <polyline points="300,520 360,490 420,500 480,440 540,420 600,360 660,340 720,300 780,280 840,260 900,250" fill="none" stroke="url(#bar-a)" stroke-width="3"/>
+  <polyline points="300,540 360,525 420,520 480,495 540,480 600,450 660,430 720,400 780,390 840,375 900,360" fill="none" stroke="#5F7280" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- queue list -->
+  <rect x="948" y="260" width="276" height="300" rx="10" fill="#141C25" stroke="#243240"/>
+  <rect x="972" y="284" width="80" height="10" rx="2" fill="#5F7280"/>
+  <rect x="972" y="320" width="228" height="36" rx="6" fill="#0E1520"/>
+  <circle cx="990" cy="338" r="4" fill="#2EE6C5"/>
+  <rect x="1004" y="333" width="120" height="10" rx="2" fill="#94A4B3"/>
+  <rect x="972" y="368" width="228" height="36" rx="6" fill="#0E1520"/>
+  <circle cx="990" cy="386" r="4" fill="#56A9FF"/>
+  <rect x="1004" y="381" width="90" height="10" rx="2" fill="#94A4B3"/>
+  <rect x="972" y="416" width="228" height="36" rx="6" fill="#0E1520"/>
+  <circle cx="990" cy="434" r="4" fill="#2EE6C5"/>
+  <rect x="1004" y="429" width="140" height="10" rx="2" fill="#94A4B3"/>
+  <rect x="972" y="464" width="228" height="36" rx="6" fill="#0E1520"/>
+  <circle cx="990" cy="482" r="4" fill="#E4B53C"/>
+  <rect x="1004" y="477" width="100" height="10" rx="2" fill="#94A4B3"/>
+  <!-- status -->
+  <rect x="276" y="596" width="948" height="120" rx="10" fill="#141C25" stroke="#243240"/>
+  <circle cx="308" cy="656" r="8" fill="#2EE6C5"/>
+  <text x="328" y="662" font-family="'JetBrains Mono', monospace" font-size="15" fill="#EAF1F7">agent live · processing intake · 3 drafts awaiting review</text>
+  <rect x="1100" y="636" width="100" height="40" rx="8" fill="url(#bar-a)"/>
+  <text x="1150" y="661" text-anchor="middle" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#0C1117">Deploy</text>
+</svg>

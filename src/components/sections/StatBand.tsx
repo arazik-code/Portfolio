@@ -5,12 +5,12 @@ import { motion } from 'framer-motion'
 import { gsap, ScrollTrigger } from '@/lib/gsap'
 
 const STATS = [
-  { target: 95, suffix: '%', isRank: false, duration: 1.2, label: 'of AI pilots never reach production', source: 'MIT · Deloitte · Gartner' },
-  { target: 7,  suffix: '%', isRank: false, duration: 0.8, label: 'of turnover in EU AI Act fines · Aug 2 2026', source: 'artificialintelligenceact.eu' },
-  { target: 1,  suffix: '',  isRank: true,  duration: 0,   label: 'ransomware target — manufacturing, 4 years running', source: 'IBM X-Force · Rockwell' },
+  { target: 95, suffix: '%', isRank: false, duration: 1.2, label: 'of AI pilots never reach production', source: 'MIT · Deloitte · Gartner', color: 'var(--coral)' },
+  { target: 7,  suffix: '%', isRank: false, duration: 0.8, label: 'of turnover in EU AI Act fines · Aug 2 2026', source: 'artificialintelligenceact.eu', color: 'var(--gold)' },
+  { target: 1,  suffix: '',  isRank: true,  duration: 0,   label: 'ransomware target — manufacturing, 4 years running', source: 'IBM X-Force · Rockwell', color: 'var(--cold)' },
 ]
 
-function CountUp({ target, suffix, duration, isRank }: (typeof STATS)[0]) {
+function CountUp({ target, suffix, duration, isRank, color }: (typeof STATS)[0]) {
   const ref = useRef<HTMLSpanElement>(null)
 
   useEffect(() => {
@@ -59,7 +59,7 @@ export default function StatBand() {
               viewport={{ once: true, margin: '-8%' }}
               transition={{ duration: 0.6, delay: i * 0.12, ease: [0.16, 1, 0.3, 1] }}
             >
-              <div className="stat-number">
+              <div className="stat-number" style={{ color: stat.color }}>
                 <CountUp {...stat} />
               </div>
               <p className="stat-label">{stat.label}</p>

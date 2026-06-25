@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="teal-glow" cx="78%" cy="88%" r="55%">
+      <stop offset="0%" stop-color="#2EE6C5" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#2EE6C5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gold-glow" cx="12%" cy="12%" r="45%">
+      <stop offset="0%" stop-color="#E4B53C" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#E4B53C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#5E7280" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C1117"/>
+      <stop offset="100%" stop-color="#0E1520"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#teal-glow)"/>
+  <rect width="1200" height="630" fill="url(#gold-glow)"/>
+
+  <!-- brand mark -->
+  <g transform="translate(96 96)">
+    <g transform="rotate(45)">
+      <rect x="-13" y="-13" width="26" height="26" rx="3" fill="none" stroke="#2EE6C5" stroke-width="2.2"/>
+      <rect x="-4.5" y="-4.5" width="9" height="9" rx="1.5" fill="#2EE6C5"/>
+    </g>
+    <text x="34" y="7" font-family="'Space Grotesk', Helvetica, sans-serif" font-size="28" font-weight="700" fill="#EAF1F7" letter-spacing="-0.5">AEGIX</text>
+  </g>
+
+  <!-- eyebrow -->
+  <text x="96" y="300" font-family="'JetBrains Mono', monospace" font-size="20" letter-spacing="3" fill="#2EE6C5" text-transform="uppercase">AI &amp; Security Engineering · FR / EN</text>
+
+  <!-- headline -->
+  <text x="92" y="392" font-family="'Space Grotesk', Helvetica, sans-serif" font-size="104" font-weight="700" fill="#EAF1F7" letter-spacing="-3">Safe AI.</text>
+  <text x="92" y="498" font-family="'Space Grotesk', Helvetica, sans-serif" font-size="104" font-weight="700" fill="#2EE6C5" letter-spacing="-3">Shipped AI.</text>
+
+  <!-- footer strip -->
+  <text x="96" y="568" font-family="'JetBrains Mono', monospace" font-size="18" letter-spacing="2" fill="#94A4B3">Meknès → Europe francophone · aegix.io</text>
+</svg>

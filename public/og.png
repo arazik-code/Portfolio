@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1117"/>
+      <stop offset="100%" stop-color="#141C25"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2EE6C5"/>
+      <stop offset="100%" stop-color="#E4B53C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="620" width="1200" height="10" fill="url(#accent)"/>
+  <path d="M540 230L600 170L660 230L600 290Z" fill="none" stroke="#2EE6C5" stroke-width="4" stroke-linejoin="round" opacity="0.3"/>
+  <text x="600" y="380" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="72" font-weight="700" letter-spacing="-2" fill="#EAF1F7">AEGIX</text>
+  <text x="600" y="430" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" letter-spacing="6" fill="#94A4B3" text-transform="uppercase">SAFE AI. SHIPPED AI.</text>
+</svg>

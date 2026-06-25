@@ -18,3 +18,16 @@ node_modules/
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# Tool directories
+.claude/
+.mimocode/
+
+# Prompt/plan files
+*.txt
+docs/
+error.txt
+*.pdf
+Execution-Plan-Safe-and-Shipped.html
+AI-Opportunity-Signal-Desk.html
+Assets/

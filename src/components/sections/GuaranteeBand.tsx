@@ -2,16 +2,16 @@
 
 import { motion } from 'framer-motion'
 import { MagneticButton } from '@/components/ui/MagneticButton'
+import { Check } from '@/components/icons/Icons'
+import { useI18n } from '@/lib/i18n'
 
-const PILLARS = [
-  { icon: '◈', text: 'Free pilot / scorecard before any invoice' },
-  { icon: '◈', text: 'Plain-language report in French' },
-  { icon: '◈', text: 'Cancel at assessment stage, no questions' },
-]
+const PILLAR_ICONS = [Check, Check, Check]
 
 export default function GuaranteeBand() {
+  const { t } = useI18n()
+
   return (
-    <section className="guarantee-band" id="proof">
+    <section className="guarantee-band" id="guarantee">
       <div className="section-container">
         <motion.div
           className="guarantee-inner"
@@ -20,25 +20,25 @@ export default function GuaranteeBand() {
           viewport={{ once: true, margin: '-8%' }}
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
         >
-          <p className="section-eyebrow teal">Proof-First Guarantee</p>
-          <h2 className="section-h2">You see the results before you commit.</h2>
+          <p className="section-eyebrow teal">{t.guarantee.eyebrow}</p>
+          <h2 className="section-h2">{t.guarantee.headline}</h2>
 
-          <p className="guarantee-body">
-            Every engagement starts with a diagnostic. You see the gap, the fix, and the expected
-            outcome before writing a single euro. No black box. No lock-in. No commitment required.
-          </p>
+          <p className="guarantee-body">{t.guarantee.body}</p>
 
           <div className="guarantee-pillars">
-            {PILLARS.map((p) => (
-              <div key={p.text} className="pillar">
-                <span className="pillar-icon">{p.icon}</span>
-                <p className="pillar-text">{p.text}</p>
-              </div>
-            ))}
+            {t.guarantee.pillars.map((p, i) => {
+              const Icon = PILLAR_ICONS[i]
+              return (
+                <div key={i} className="pillar">
+                  <span className="pillar-icon"><Icon size={18} /></span>
+                  <p className="pillar-text">{p.text}</p>
+                </div>
+              )
+            })}
           </div>
 
           <MagneticButton href="#contact" variant="primary">
-            Book your free diagnostic →
+            {t.cta.button}
           </MagneticButton>
         </motion.div>
       </div>

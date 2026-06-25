@@ -21,6 +21,7 @@ export function MagneticButton({ children, className, onClick, href, variant = '
     </a>
   ) : (
     <button
+      type="button"
       className={clsx(variant === 'primary' ? 'cta-primary' : 'cta-ghost', className)}
       onClick={onClick}
     >

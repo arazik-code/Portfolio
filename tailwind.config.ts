@@ -9,15 +9,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bg: '#0C1117',
-        teal: '#2EE6C5',
-        gold: '#E4B53C',
-        coral: '#FF6B6B',
-        ink: '#EAF1F7',
-        mut: '#94A4B3',
-        faint: '#5F7280',
-        surface: '#141C25',
-        border: '#243240',
+        bg: '#0D0A1A',
+        teal: '#B388FF',
+        gold: '#FFD54F',
+        coral: '#FF6B9D',
+        ink: '#E8E0F7',
+        mut: '#9B8FB8',
+        faint: '#6B5F82',
+        surface: '#16122B',
+        border: '#2A2145',
       },
       fontFamily: {
         display: ['var(--font-display)', 'sans-serif'],

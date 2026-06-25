@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="COMPLY — EU AI Act risk file">
+  <defs>
+    <linearGradient id="bg-c" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E1520"/>
+      <stop offset="100%" stop-color="#0C1117"/>
+    </linearGradient>
+    <pattern id="grid-c" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#5E7280" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bg-c)"/>
+  <rect width="1280" height="800" fill="url(#grid-c)"/>
+  <!-- top bar -->
+  <rect x="0" y="0" width="1280" height="64" fill="#0C1117" opacity="0.6"/>
+  <rect x="40" y="24" width="220" height="16" rx="4" fill="#243240"/>
+  <rect x="1000" y="22" width="240" height="20" rx="10" fill="#0E1520" stroke="#2EE6C5" stroke-opacity="0.4"/>
+  <circle cx="1018" cy="32" r="4" fill="#2EE6C5"/>
+  <rect x="1032" y="27" width="180" height="10" rx="2" fill="#94A4B3"/>
+  <!-- doc header -->
+  <rect x="40" y="96" width="700" height="100" rx="10" fill="#141C25" stroke="#243240"/>
+  <text x="64" y="138" font-family="'JetBrains Mono', monospace" font-size="13" fill="#5F7280" letter-spacing="1">EU AI ACT — TECHNICAL FILE</text>
+  <text x="64" y="172" font-family="'Space Grotesk', sans-serif" font-size="26" font-weight="700" fill="#EAF1F7">Intake-triage assistant — risk classification</text>
+  <!-- risk badge -->
+  <rect x="760" y="96" width="480" height="100" rx="10" fill="#141C25" stroke="#243240"/>
+  <text x="784" y="132" font-family="'JetBrains Mono', monospace" font-size="12" fill="#5F7280" letter-spacing="1">RISK CLASSIFICATION</text>
+  <rect x="784" y="148" width="150" height="34" rx="8" fill="#2EE6C5" fill-opacity="0.12" stroke="#2EE6C5" stroke-opacity="0.5"/>
+  <text x="859" y="170" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="700" fill="#2EE6C5">Limited</text>
+  <rect x="950" y="148" width="150" height="34" rx="8" fill="#0E1520" stroke="#243240"/>
+  <text x="1025" y="170" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="600" fill="#5F7280">High</text>
+  <rect x="1116" y="148" width="110" height="34" rx="8" fill="#0E1520" stroke="#243240"/>
+  <text x="1171" y="170" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="600" fill="#5F7280">Minimal</text>
+  <!-- main doc body -->
+  <rect x="40" y="220" width="700" height="464" rx="10" fill="#141C25" stroke="#243240"/>
+  <text x="64" y="256" font-family="'JetBrains Mono', monospace" font-size="12" fill="#5F7280" letter-spacing="1">A1 — INTENDED USE</text>
+  <rect x="64" y="272" width="652" height="9" rx="2" fill="#94A4B3"/>
+  <rect x="64" y="290" width="600" height="9" rx="2" fill="#94A4B3"/>
+  <rect x="64" y="308" width="620" height="9" rx="2" fill="#94A4B3"/>
+  <text x="64" y="352" font-family="'JetBrains Mono', monospace" font-size="12" fill="#5F7280" letter-spacing="1">A2 — TRANSPARENCY LABELS</text>
+  <rect x="64" y="376" width="200" height="28" rx="6" fill="#0E1520" stroke="#2EE6C5" stroke-opacity="0.4"/>
+  <circle cx="80" cy="390" r="4" fill="#2EE6C5"/>
+  <rect x="92" y="385" width="120" height="10" rx="2" fill="#EAF1F7"/>
+  <rect x="276" y="376" width="200" height="28" rx="6" fill="#0E1520" stroke="#2EE6C5" stroke-opacity="0.4"/>
+  <circle cx="292" cy="390" r="4" fill="#2EE6C5"/>
+  <rect x="304" y="385" width="120" height="10" rx="2" fill="#EAF1F7"/>
+  <rect x="488" y="376" width="200" height="28" rx="6" fill="#0E1520" stroke="#243240"/>
+  <circle cx="504" cy="390" r="4" fill="#5F7280"/>
+  <rect x="516" y="385" width="100" height="10" rx="2" fill="#5F7280"/>
+  <text x="64" y="440" font-family="'JetBrains Mono', monospace" font-size="12" fill="#5F7280" letter-spacing="1">A3 — DATA GOVERNANCE</text>
+  <rect x="64" y="456" width="652" height="9" rx="2" fill="#94A4B3"/>
+  <rect x="64" y="474" width="540" height="9" rx="2" fill="#94A4B3"/>
+  <rect x="64" y="492" width="610" height="9" rx="2" fill="#94A4B3"/>
+  <text x="64" y="536" font-family="'JetBrains Mono', monospace" font-size="12" fill="#5F7280" letter-spacing="1">A4 — HUMAN OVERSIGHT</text>
+  <rect x="64" y="552" width="652" height="9" rx="2" fill="#94A4B3"/>
+  <rect x="64" y="570" width="580" height="9" rx="2" fill="#94A4B3"/>
+  <rect x="64" y="610" width="280" height="36" rx="8" fill="#2EE6C5" fill-opacity="0.12" stroke="#2EE6C5" stroke-opacity="0.4"/>
+  <text x="204" y="633" text-anchor="middle" font-family="'Inter', sans-serif" font-size="13" font-weight="600" fill="#2EE6C5">Ready to file</text>
+  <!-- right: compliance scorecard -->
+  <rect x="760" y="220" width="480" height="464" rx="10" fill="#141C25" stroke="#243240"/>
+  <text x="784" y="256" font-family="'JetBrains Mono', monospace" font-size="12" fill="#5F7280" letter-spacing="1">EXPOSURE SCORECARD</text>
+  <text x="784" y="320" font-family="'Space Grotesk', sans-serif" font-size="64" font-weight="700" fill="#2EE6C5">82</text>
+  <text x="784" y="348" font-family="'JetBrains Mono', monospace" font-size="12" fill="#94A4B3">/ 100 — ready to file</text>
+  <!-- bars -->
+  <text x="784" y="396" font-family="'JetBrains Mono', monospace" font-size="11" fill="#5F7280">Documentation</text>
+  <rect x="784" y="406" width="432" height="8" rx="4" fill="#0E1520"/>
+  <rect x="784" y="406" width="410" height="8" rx="4" fill="#2EE6C5"/>
+  <text x="784" y="446" font-family="'JetBrains Mono', monospace" font-size="11" fill="#5F7280">Transparency</text>
+  <rect x="784" y="456" width="432" height="8" rx="4" fill="#0E1520"/>
+  <rect x="784" y="456" width="380" height="8" rx="4" fill="#2EE6C5"/>
+  <text x="784" y="496" font-family="'JetBrains Mono', monospace" font-size="11" fill="#5F7280">Human oversight</text>
+  <rect x="784" y="506" width="432" height="8" rx="4" fill="#0E1520"/>
+  <rect x="784" y="506" width="360" height="8" rx="4" fill="#E4B53C"/>
+  <text x="784" y="546" font-family="'JetBrains Mono', monospace" font-size="11" fill="#5F7280">Data governance</text>
+  <rect x="784" y="556" width="432" height="8" rx="4" fill="#0E1520"/>
+  <rect x="784" y="556" width="300" height="8" rx="4" fill="#FF6B6B"/>
+  <text x="784" y="596" font-family="'JetBrains Mono', monospace" font-size="11" fill="#5F7280">Logging &amp; audit</text>
+  <rect x="784" y="606" width="432" height="8" rx="4" fill="#0E1520"/>
+  <rect x="784" y="606" width="395" height="8" rx="4" fill="#2EE6C5"/>
+  <rect x="784" y="636" width="432" height="34" rx="8" fill="#0E1520" stroke="#243240"/>
+  <text x="800" y="658" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94A4B3">1 gap remaining — remediation in sprint</text>
+</svg>
